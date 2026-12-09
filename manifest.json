@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "poweradmin-dns",
+  "access_provider_type": "poweradmin-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "poweradmin-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.poweradmin-dns.name",
+  "description": "ACME DNS-01 via Poweradmin."
+}

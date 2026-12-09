@@ -1,0 +1,7 @@
+{
+  "plugin.poweradmin-dns.name": "Poweradmin",
+  "plugin.poweradmin-dns.description": "ACME DNS-01 via Poweradmin.",
+  "plugin.poweradmin-dns.access.baseUrl": "Base URL",
+  "plugin.poweradmin-dns.access.apiKey": "API key",
+  "plugin.poweradmin-dns.config.httpTimeout": "API request timeout in seconds"
+}

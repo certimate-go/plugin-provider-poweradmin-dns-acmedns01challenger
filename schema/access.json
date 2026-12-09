@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "poweradmin-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "baseUrl",
+        "valueType": "text",
+        "labelKey": "plugin.poweradmin-dns.access.baseUrl",
+        "required": true,
+        "inputType": "url"
+      },
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.poweradmin-dns.access.apiKey",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

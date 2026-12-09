@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "poweradmin-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.poweradmin-dns.config.httpTimeout"
+      }
+    ]
+  }
+}
